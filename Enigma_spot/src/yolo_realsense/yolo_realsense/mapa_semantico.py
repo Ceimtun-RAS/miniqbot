@@ -201,7 +201,7 @@ class MapaSemantico3D(Node):
                     data['missing_count'] += 1
                     limite = 10 if data['tipo'] == 'semiestatico' else 35
                     if data['missing_count'] >= limite:
-                        self.get_logger().warn(f"Objeto movido/eliminado de memoria: {data['clase']} #{obj_id}")
+                        self.get_logger().warning(f"Objeto movido/eliminado de memoria: {data['clase']} #{obj_id}")
                         para_borrar.append(obj_id)
 
         for obj_id in para_borrar:
