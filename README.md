@@ -26,7 +26,7 @@
 | Frank | Programa de visión por cámara | [@Frank1456](https://github.com/Frank1456) |
 | Yoseth | Programa de visión por cámara | [@usuario](https://github.com/) |
 | Juan Esteban | Cálculos dinámicos y cinematica | [@usuario](https://github.com/) |
-| Valentina Hernandez | Antigua coordinadora | [@usuario](https://github.com/) |
+| Valentina Hernandez | Fundadora del proyecto | [@usuario](https://github.com/) |
 
 ## 🎯 Descripción
 
