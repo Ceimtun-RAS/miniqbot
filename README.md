@@ -79,7 +79,7 @@ ENIGMA busca construir un **robot cuadrúpedo autónomo** capaz de desplazarse s
 
 ### Requisitos
 
-- Ubuntu con ROS 2 Lyrical [PENDIENTE: versión exacta de Ubuntu]
+- Ubuntu con ROS 2 Lyrical, Ubuntu 26.04 lts
 - Dependencias: `rclcpp`, `rclpy`, `ament_cmake_gtest`, `diagnostic_updater`
 
 ### Compilar
@@ -130,15 +130,15 @@ El proyecto avanza por fases:
 - ⏳ Caminata autónoma en terrenos irregulares.
 
 ## 📷 Evidencias
-
+```bash
 [PENDIENTE: fotos del prototipo]
 [PENDIENTE: video de la prueba de carga y de levantarse/acostarse]
 [PENDIENTE: captura de RViz con el URDF]
-
+```
 ## ✅ Conclusiones
-
+```bash
 - [PENDIENTE: conclusiones del equipo]
-
+```
 ## 📚 Referencias
 
 - ROS 2 Documentation: https://docs.ros.org
